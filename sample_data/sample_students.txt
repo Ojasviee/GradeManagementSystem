@@ -1,0 +1,14 @@
+Sample Student Records for Grade Management System
+
+Format:
+Student Name | Mathematics | Science | English | History | Computer
+
+Alice Johnson | 92 | 88 | 95 | 78 | 91
+Bob Wilson    | 85 | 76 | 82 | 90 | 88
+Carol Davis  | 78 | 85 | 91 | 82 | 79
+David Miller | 66 | 70 | 68 | 72 | 75
+Emma Brown   | 45 | 52 | 48 | 50 | 55
+
+Note:
+- Marks are in the range 0–100
+- These records are used for demonstration and testing only
